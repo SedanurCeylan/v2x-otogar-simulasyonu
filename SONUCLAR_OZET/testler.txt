@@ -1,0 +1,16 @@
+1 PASS SUMO yolculukları
+2 PASS ARM64 OMNeT++ derlemesi
+3 PASS Veins ve TraCI ile 1800 saniye
+4 PASS Araç düğümleri
+5 PASS RSU meşru alımı
+6 PASS Sinyal yazımı, TraCI geri okuması ve değişken süreler
+7 PASS Sybil algı ve yeşil artışı
+8 PASS DDoS meşru kayıp artışı
+9 PASS Replay kabul, ek yavaşlama komutu ve hız azalması
+10 PASS Dört BASLAT.command, GUI, s1 ile birebir günlük eşleşmesi
+11 PASS Senaryo çıktıları
+12 PASS Eşleştirilmiş karşılaştırma ve grafik
+13 PASS Üç serbest sağ dönüş (kuzey ve iki yan kolda ışıksız şeritten) ve güneyde bir sinyalli sağ dönüş
+14 PASS Kuzey 3+1, güney 3, iki yan kolda ışıkta 2 araç yan yana + serbest sağ şerit, arkada tek sıra
+SUMO girişleri {'1481716073#6': 3, '1481716074#14': 4, '1525542980#0': 3, '443238636#1': 3}
+Saha şerit planı doğrulaması eksik. Bu testler modelin çalışmasını sınar.

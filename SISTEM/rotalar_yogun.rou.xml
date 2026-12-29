@@ -1,0 +1,39 @@
+<routes>
+  <vType id="oto" maxSpeed="16.7" />
+  <flow id="Kr" type="oto" begin="0" end="3600" period="34.783" departLane="best">
+    <route edges="1481716074#14 114689654#1 -114689655#9" />
+  </flow>
+  <flow id="Ks" type="oto" begin="0" end="3600" period="8.696" departLane="best">
+    <route edges="1481716074#14 1481716074#18 1481716074#20" />
+  </flow>
+  <flow id="Kl" type="oto" begin="0" end="3600" period="34.783" departLane="best">
+    <route edges="1481716074#14 114667572#0 1066990193#0 1066990193#1" />
+  </flow>
+  <flow id="Gr" type="oto" begin="0" end="3600" period="34.783" departLane="best">
+    <route edges="1481716073#5 1481716073#6 114667572#0 1066990193#0 1066990193#1" />
+  </flow>
+  <flow id="Gs" type="oto" begin="0" end="3600" period="8.696" departLane="best">
+    <route edges="1481716073#5 1481716073#6 1525542981#1" />
+  </flow>
+  <flow id="Gl" type="oto" begin="0" end="3600" period="34.783" departLane="best">
+    <route edges="1481716073#5 1481716073#6 114689654#1 -114689655#9" />
+  </flow>
+  <flow id="Dr" type="oto" begin="0" end="3600" period="34.783" departLane="best">
+    <route edges="-1066990193#2 -1066990193#1 -1066990193#0 D_tek 1525542980#0 1525542981#1" />
+  </flow>
+  <flow id="Ds" type="oto" begin="0" end="3600" period="13.043" departLane="best">
+    <route edges="-1066990193#2 -1066990193#1 -1066990193#0 D_tek 1525542980#0 114689654#1 -114689655#9" />
+  </flow>
+  <flow id="Dl" type="oto" begin="0" end="3600" period="34.783" departLane="best">
+    <route edges="-1066990193#2 -1066990193#1 -1066990193#0 D_tek 1525542980#0 1481716074#18 1481716074#20" />
+  </flow>
+  <flow id="Br" type="oto" begin="0" end="3600" period="34.783" departLane="best">
+    <route edges="114689655#7 443238636#0 B_tek 443238636#1 1481716074#18 1481716074#20" />
+  </flow>
+  <flow id="Bs" type="oto" begin="0" end="3600" period="13.043" departLane="best">
+    <route edges="114689655#7 443238636#0 B_tek 443238636#1 114667572#0 1066990193#0 1066990193#1" />
+  </flow>
+  <flow id="Bl" type="oto" begin="0" end="3600" period="34.783" departLane="best">
+    <route edges="114689655#7 443238636#0 B_tek 443238636#1 1525542981#1" />
+  </flow>
+</routes>

@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+SISTEM/out/
+SISTEM/.mpl/
+SISTEM/*.log
+SISTEM/KARSILASTIRMA/
+SISTEM/src/Makefile
+SISTEM/src/*_m.*
+SISTEM/src/otogar
+0*/SONUCLAR/

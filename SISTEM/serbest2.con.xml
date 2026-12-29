@@ -1,0 +1,21 @@
+<connections>
+ <connection from="1481716074#14" to="114689654#1" fromLane="0" toLane="0" uncontrolled="true"/>
+ <!-- 160. Cadde: serit 0 serbest sag donus (isiksiz), serit 1 duz, serit 2 sol -->
+ <connection from="-1066990193#0" to="D_tek" fromLane="0" toLane="0"/>
+ <connection from="-1066990193#0" to="D_tek" fromLane="0" toLane="1"/>
+ <connection from="D_tek" to="1525542980#0" fromLane="0" toLane="0"/>
+ <connection from="D_tek" to="1525542980#0" fromLane="1" toLane="1"/>
+ <connection from="D_tek" to="1525542980#0" fromLane="1" toLane="2"/>
+ <connection from="1525542980#0" to="1525542981#1" fromLane="0" toLane="0" uncontrolled="true"/>
+ <connection from="1525542980#0" to="114689654#1" fromLane="1" toLane="0"/>
+ <connection from="1525542980#0" to="1481716074#18" fromLane="2" toLane="1"/>
+ <!-- 108. Cadde: serit 0 serbest sag donus (isiksiz), serit 1 duz, serit 2 sol -->
+ <connection from="443238636#0" to="B_tek" fromLane="0" toLane="0"/>
+ <connection from="443238636#0" to="B_tek" fromLane="0" toLane="1"/>
+ <connection from="B_tek" to="443238636#1" fromLane="0" toLane="0"/>
+ <connection from="B_tek" to="443238636#1" fromLane="1" toLane="1"/>
+ <connection from="B_tek" to="443238636#1" fromLane="1" toLane="2"/>
+ <connection from="443238636#1" to="1481716074#18" fromLane="0" toLane="0" uncontrolled="true"/>
+ <connection from="443238636#1" to="114667572#0" fromLane="1" toLane="0"/>
+ <connection from="443238636#1" to="1525542981#1" fromLane="2" toLane="1"/>
+</connections>
