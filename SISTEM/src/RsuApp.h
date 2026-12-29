@@ -9,7 +9,7 @@
 namespace veins_otogar {
 
 // RSU: 802.11p'den gelen BSM'leri imza dogrulama kuyruguna alir (kapasite VARSAYIM),
-// kollardaki talebi sayar, I-SIG benzeri uyarlamali sinyal kontrolu yapar, gercek olay DENM'ini yayinlar,
+// kollardaki talebi sayar, arac verisiyle uyarlamali sinyal kontrolu yapar (sure kurali VARSAYIM), gercek olay DENM'ini yayinlar,
 // ve kosumun tum olcumlerini (ozet/log/kare JSON) yazar.
 class RsuApp : public veins::DemoBaseApplLayer {
 public:

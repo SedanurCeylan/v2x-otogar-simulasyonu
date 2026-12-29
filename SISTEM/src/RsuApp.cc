@@ -108,7 +108,7 @@ void RsuApp::kontrol()
         if (r.second.d > algiMesafe) continue;
         algilanan[r.second.kol]++;
     }
-    // I-SIG benzeri uyarlamali sinyal kontrolu (Chen ve ark., 2018)
+    // Uyarlamali sinyal kontrolu: sure kurali bu calismanin varsayimi; arac verisiyle sinyal fikri Chen ve ark. (2018)
     if (yonetici->isConnected() && t >= fazBitis) {
         if (!sari) { sinyalUygula(faz, true); sari = true; fazBitis = t + sariSure; }
         else if (!kirmizi) {

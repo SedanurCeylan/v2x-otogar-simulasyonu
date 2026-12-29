@@ -69,7 +69,7 @@ Koşumlar macOS'ta (Apple Silicon) SUMO 1.26.0, OMNeT++ 6.1 ve Veins 5.3.1 ile y
 
 - `hazirla.py` temel trafiği (`rotalar.rou.xml`) üretir. Koşumlar `rotalar_yogun.rou.xml` dosyasını kullanır: aynı 12 akım, araç aralıkları 2,3'e bölünmüş, yaklaşık 2.200 araç/saat. Bu ikinci dosyayı üreten bir betik yoktur, dosya hazır verilmiştir. Talebin nasıl seçildiği [talep_secimi.txt](SONUCLAR_OZET/talep_secimi.txt) dosyasında.
 - Yol ağı OpenStreetMap verisinden `ag.sh`, `serit.py` ve `duzelt.py` ile üretilir.
-- Trafik talebi, şerit sayıları ve dönüş izinleri sahada ölçülmedi. Işık kuralı bu çalışmanın varsayımıdır. Sonuçlar bu kavşak modeli, bu talep ve bu saldırı şiddetleri için geçerlidir.
+- Trafik talebi, şerit sayıları ve dönüş izinleri sahada ölçülmedi. Işık süresini hesaplayan kural bu çalışmanın varsayımıdır; araç verisiyle sinyal kontrolü fikri Chen ve ark. (2018) çalışmasından gelir. Sonuçlar bu kavşak modeli, bu talep ve bu saldırı şiddetleri için geçerlidir.
 
 ## Başkalarına ait parçalar ve lisans
 
